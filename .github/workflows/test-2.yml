@@ -1,0 +1,10 @@
+name: multiple shell commands in single step
+on: workflow_dispatch
+jobs:
+  multiple:
+    runs-on: ubuntu-latest  
+    steps:
+      - name: multi shell steps
+        run: |
+          echo "Hello welocme to GHA"
+          echo "This GHA is for multi steps"
